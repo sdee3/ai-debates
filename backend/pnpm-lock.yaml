@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       convex:
-        specifier: ^1.49.0
-        version: 1.49.0
+        specifier: ^1.51.2
+        version: 1.51.2
     devDependencies:
       '@edge-runtime/vm':
         specifier: ^5.0.0
@@ -23,12 +23,12 @@ importers:
         version: 6.0.2
       convex-test:
         specifier: ^0.0.67
-        version: 0.0.67(convex@1.49.0)
+        version: 0.0.67(convex@1.51.2)
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
       vitest:
-        specifier: ^5.1.0
+        specifier: ^5.0.5
         version: 5.1.0(@edge-runtime/vm@5.0.0)(@types/node@26.6.6)(vite@8.3.6(@types/node@26.6.6)(esbuild@0.27.0))
 
 packages:
@@ -472,8 +472,8 @@ packages:
     peerDependencies:
       convex: ^1.43.0
 
-  convex@1.49.0:
-    resolution: {integrity: sha512-mkr9oXF8/arkCI1kvYyGytWd62oVXNABh4uwLeI4UQVN6Zuudm4DlmSzNUJKF63djk6f/uUXC+6ffuVSkPLvzA==}
+  convex@1.51.2:
+    resolution: {integrity: sha512-FHTW+yxQ8NLTMmEup04gx1tQ+RXizHGmXETTT4w5zSAbrYixBIb3mw7rEFokTQSE/xp9JJbzNjJaAisGC9oxNw==}
     engines: {node: '>=22.0.0', npm: '>=7.0.0'}
     hasBin: true
     peerDependencies:
@@ -752,8 +752,8 @@ packages:
     engines: {node: '>=20.11'}
     hasBin: true
 
-  ws@8.21.0:
-    resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -1000,15 +1000,15 @@ snapshots:
 
   chai@6.3.0: {}
 
-  convex-test@0.0.67(convex@1.49.0):
+  convex-test@0.0.67(convex@1.51.2):
     dependencies:
-      convex: 1.49.0
+      convex: 1.51.2
 
-  convex@1.49.0:
+  convex@1.51.2:
     dependencies:
       esbuild: 0.27.0
       prettier: 3.9.10
-      ws: 8.21.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1225,4 +1225,4 @@ snapshots:
 
   why-is-node-running@3.2.1: {}
 
-  ws@8.21.0: {}
+  ws@8.23.1: {}
